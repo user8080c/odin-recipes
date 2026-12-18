@@ -26,9 +26,13 @@ odin-recipes/
 │
 ├── index.html
 ├── recipes/
-│   ├── recipe-1.html
-│   ├── recipe-2.html
-│   └── recipe-3.html
+│   ├── chicken_and_rice_soup.html
+│   ├── chocolate_crinkle.html
+│   └── lemon_pie.html
+├── img/
+│   ├── chocolate_crinkle_cookie_cake.jpg
+│   ├── hearty_chicken_and_rice_soup.jpg
+│   └── lemon_pie.jpg
 │
 └── README.md
 ```
